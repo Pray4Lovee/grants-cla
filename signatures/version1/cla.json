@@ -1,1 +1,17 @@
-{}
+{
+  "version": "1.0",
+  "contributors": [
+    {
+      "username": "Pray4Lovee",
+      "signed_at": "2025-12-16T22:00:00Z",
+      "pr_number": 47,
+      "commit": "INSERT_COMMIT_SHA"
+    },
+    {
+      "username": "takahser",
+      "signed_at": "2025-12-16T22:05:00Z",
+      "pr_number": 48,
+      "commit": "INSERT_COMMIT_SHA"
+    }
+  ]
+}
